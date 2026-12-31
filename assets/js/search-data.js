@@ -44,15 +44,15 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/tutorials/";
           },
-        },{id: "post-lho-fellows-program-six-months",
+        },{id: "post-",
       
-        title: "LHO Fellows Program – Six months",
+        title: "",
       
-      description: "My final LHO Fellows update – what my calibration project is really about, seismometers in the LVEA, a public tour, Halloween in the control room, hikes across Washington and Oregon, and saying goodbye to Hanford.",
+      description: "",
       section: "Posts",
       handler: () => {
         
-          window.location.href = "/blog/2026/LHO-final/";
+          window.location.href = "/blog/2026/2026-12-31-LHO-final/";
         
       },
     },{id: "post-lho-fellows-program-four-months-at-hanford",
